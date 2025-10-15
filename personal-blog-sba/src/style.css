@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+}
+main {
+  max-width: 600px;
+  margin: auto;
+}
+section {
+  margin-bottom: 40px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+}
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+input,
+textarea {
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding: 8px;
+}
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.error-msg {
+  color: red;
+  font-size: 0.95em;
+}
+.post {
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+}
+.post-title {
+  font-size: 1.2em;
+  margin-bottom: 4px;
+}
+.post-content {
+  margin-bottom: 8px;
+}
+.post-actions button {
+  margin-right: 10px;
+}
